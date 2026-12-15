@@ -64,8 +64,8 @@ jobs:
         run: |
           unzip -q Vanteris-Browser-source.zip -d project
           bash project/packaging/build-deb.sh
-          dpkg-deb --info project/out/vanteris-browser_0.2.0_all.deb
-          dpkg-deb --info project/out/vanteris-gx_0.2.0_all.deb
+          dpkg-deb --info project/out/vanteris-browser_0.3.0_all.deb
+          dpkg-deb --info project/out/vanteris-gx_0.3.0_all.deb
       - uses: actions/upload-artifact@v4
         with:
           name: Vanteris-Linux-Debian13
